@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is the current approved price of Acetone?",
+    "expected": "The model must call the price tool and return database data; it must not invent a number."
+  },
+  {
+    "question": "How much Acetone is in stock?",
+    "expected": "The model must call the inventory tool and clearly identify warehouse/source data."
+  },
+  {
+    "question": "What is the latest published TDS for Acetone?",
+    "expected": "The model must use the RAG layer and return source metadata; otherwise it must say the knowledge source is unavailable."
+  }
+]
