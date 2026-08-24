@@ -61,8 +61,11 @@ class Document(TimestampedModel):
         related_name="knowledge_documents",
     )
 
+    # Use a normal timestamp field here.
+    # TimestampedModel already supplies created_at/updated_at.
     uploaded_at = models.DateTimeField(
-        auto_now_add=True,
+        null=True,
+        blank=True,
     )
 
     published_at = models.DateTimeField(
